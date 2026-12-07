@@ -1,7 +1,5 @@
 # Collection-of-Shell
 
-\<p align="center">   \<b>Shell Script Collection\</b>   \<br>   Linux Automation · Network Discovery · Security Tools · System Administration \</p>
-
 ## 项目简介
 
 **Collection-of-Shell** 是一个个人 Shell 脚本集合项目，主要用于收集、整理和实践日常 Linux 系统管理、网络探测、安全工具配置以及自动化运维过程中使用的 Shell 脚本。
